@@ -22,7 +22,7 @@ Train the model using training sets
 Plot for residual error
 
 ## Program:
-```
+```python
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -87,6 +87,7 @@ plt.ylabel("Residual Errors")
 
 plt.savefig("residual_errors.png")
 plt.show()
+
 ```
 ## Output:
 
